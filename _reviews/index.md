@@ -1,7 +1,6 @@
 ---
 layout: narrow
+title: Reviews
 ---
-
-### Reviews
 
 [Lady Bird](lady_bird) 
