@@ -1,6 +1,7 @@
 ---
 layout: null
 sitemap: false
+hidden: true
 permalink: /2026-04-26-prc-watermark/
 redirect_to: https://github.com/lawrencefeng17/PRC-Watermark?tab=readme-ov-file#a-new-embedding-algorithm-tree-based-xor-watermarking-for-language-models
 ---
