@@ -1,7 +1,7 @@
 ---
 layout: null
 title: "Learning to Remember"
-subtitle: "Downstream forgetting is an upstream problem."
+subtitle: "Early data exposure improves robustness to subsequent fine-tuning (COLM 2026)"
 author: Lawrence Feng, Gaurav R. Ghosal, Jacob Mitchell Springer, Ziqian Zhong, Aditi Raghunathan
 date: 2026-05-16
 tags: [Projects]
