@@ -5,7 +5,7 @@ layout: page
 
 I suppose I should begin with a standard introduction...
 
-> Hi, I'm Lawrence! I am an Anthropic AI Safety Fellow. I am currently on leave from my Masters in Machine Learning at CMU. In May 2026, I finished my undergraduate degree, also at CMU, where I studied statistics and machine learning and did the SCS Honors Research Thesis under Aditi Raghunathan.
+> Hi, I'm Lawrence! I am an Anthropic AI Safety Fellow. In May 2026, I finished my undergraduate degree, also at CMU, where I studied statistics and machine learning and did the SCS Honors Research Thesis under Aditi Raghunathan.
 
 > I have a broad interest in the field of artificial intelligence, including safety. I also spend time thinking about how our social and political institutions will need to adapt in the presence of powerful artificial intelligence. I’m working to increase the breadth and depth of my intuition, knowledge, and fascination with this intellectually rich and deeply transformative field.
 
