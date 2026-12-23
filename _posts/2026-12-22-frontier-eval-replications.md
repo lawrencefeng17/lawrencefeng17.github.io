@@ -1,7 +1,6 @@
 ---
 layout: standalone
 title: "Open-sourcing Replications of 12 System Card Alignment Evaluations"
-subtitle: "Anthropic Fellows Program, with Arthur Conmy"
 author: Lawrence Feng, Arthur Conmy
 date: 2026-12-22
 tags: [Projects]
