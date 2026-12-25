@@ -7,8 +7,8 @@ layout: null
     {% if site.title %}
     <title>{{ site.title | xml_escape }}</title>
     {% endif %}
-    {% if site.rss-description %}
-    <description>{{ site.rss-description | xml_escape }}</description>
+    {% if site.description %}
+    <description>{{ site.description | xml_escape }}</description>
     {% endif %}
     <link>{{ '/' | absolute_url }}</link>
     <atom:link href="{{ 'feed.xml' | absolute_url }}" rel="self" type="application/rss+xml" />

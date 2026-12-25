@@ -1,5 +1,5 @@
 ---
-layout: narrow
+layout: page
 ---
 # Robustness, Unlearning, and Control
 

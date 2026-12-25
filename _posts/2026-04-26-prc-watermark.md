@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: standalone
 sitemap: false
 hidden: true
 permalink: /2026-04-26-prc-watermark/
