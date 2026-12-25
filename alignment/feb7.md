@@ -1,5 +1,5 @@
 ---
-layout: narrow
+layout: page
 ---
 # AI, AGI, AI Safety
 

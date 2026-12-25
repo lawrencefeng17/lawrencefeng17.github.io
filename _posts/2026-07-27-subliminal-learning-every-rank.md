@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: standalone
 title: "Subliminal Learning Happens at Every Rank"
 subtitle: "Given the Right Learning Rate and Enough Data"
 author: Lawrence Feng

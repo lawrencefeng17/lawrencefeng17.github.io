@@ -1,5 +1,5 @@
 ---
-layout: null
+layout: standalone
 title: "Learning to Remember"
 subtitle: "Early data exposure improves robustness to subsequent fine-tuning (COLM 2026)"
 author: Lawrence Feng, Gaurav R. Ghosal, Jacob Mitchell Springer, Ziqian Zhong, Aditi Raghunathan

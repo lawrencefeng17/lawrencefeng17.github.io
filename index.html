@@ -1,5 +1,56 @@
 ---
-layout: home
-title: Lawrence Feng
-subtitle: "some thoughts and some notes"
+layout: base
 ---
+{%- comment -%}
+All the writing here is Lawrence's own; don't add or reword copy.
+To tuck something away, pair <button data-opens="name">phrase</button> with <span class="more" id="name">...</span>
+{%- endcomment -%}
+{%- assign to = site.data.links -%}
+<main>
+<h1>Hi, I'm Lawrence!</h1>
+<p>I am currently doing the Anthropic AI Safety Fellowship until March. I'm more than open to chatting about opportunities in AI safety!</p>
+<ul class="reach">
+<li><a href="mailto:{{ to.email }}">{{ to.email }}</a></li>
+<li><a href="{{ '/meeting/' | relative_url }}">meeting</a></li>
+<li><a href="{{ to.github }}">github</a></li>
+<li><a href="{{ to.resume | relative_url }}">resume</a></li>
+<li><a href="{{ '/aboutme/' | relative_url }}">about me</a></li>
+</ul>
+
+<p>I've run <button data-opens="running">one marathon</button>! <span class="more" id="running">I am currently running 20 miles a week! I'd love to run with you!</span></p>
+<p>I try and see <button data-opens="sunsets">every sunset</button><span class="more" id="sunsets">, and post a lot of sunset photos to <a href="{{ to.strava }}">strava</a></span>.</p>
+<p>I love to <button data-opens="hiking">hike</button>! <span class="more" id="hiking">Marin is one of my favorite places in the world!</span></p>
+<p>I was the <button data-opens="casi">lead organizer</button> of the <a href="https://cmuaisafety.com/">Carnegie Mellon AI Safety Initiative</a> from 25-26! <span class="more" id="casi">It is one of the things I am most proud of doing! Shoutout to Louis, Vy, Eddie, Shriyan, and Nirvik! I personally believe I was most effective at <button data-opens="outreach">big tent outreach</button>! <span class="more" id="outreach">The organization is now one of the largest on campus, roughly after 3 semesters of rapid growth.</span></span></p>
+<p>People often call me <button data-opens="equanimous">chill, wise, and refreshing</button>. <span class="more" id="equanimous">The word is equanimous, which I learned from Chris Lakin. I think I can be good listener. I enjoy talking to people about life <em>outside</em> AI safety, such as love, meaning, and <button data-opens="family">family</button>. <span class="more" id="family">(I was once very bitter and resentful toward my family and my life, but have moved far beyond that now).</span></span></p>
+<p>I am in a wonderful multi-year long relationship with <a href="https://spavlinek.github.io/">Sara</a>.</p>
+<p>Not so much these days, but I used to really like <button data-opens="law">constitutional law</button> and jurisprudential philosophy. <span class="more" id="law">This was really interesting to me. I used to listen to the oral arguments and read the arguments.</span></p>
+<p>I'm a big fan of <button data-opens="stories">short stories</button>. <span class="more" id="stories">I like <a href="https://www.thisamericanlife.org/">This American Life</a>.</span></p>
+
+<h2>I'm currently wondering</h2>
+<ul>
+<li>if we build superintelligence, is handover inevitable? {% include mail.html subject="is handover inevitable?" %}</li>
+<li>is handover bad? {% include mail.html subject="is handover bad?" %}</li>
+<li>models are probably going to be superhumanly aware of their situation (i.e. evaluation awareness, training awareness, user awareness). what do we do as we approach the limit? {% include mail.html subject="what do we do as we approach the limit?" %}</li>
+</ul>
+<h2>I currently want to, and would love to chat with people about</h2>
+<ul>
+<li>doing more AI safety comms! I did the <a href="https://www.youtube.com/watch?v=U2DDKdUvq6k">“Are We Cooked?”</a> faculty panel, and it went kinda viral. {% include mail.html subject="AI safety comms" %}</li>
+<li>read more Scifi. Enjoyed Exhalation from Ted Chiang {% include mail.html subject="Scifi" %}</li>
+</ul>
+<h2>some thoughts and some notes</h2>
+<ul class="posts">
+{%- for post in site.posts -%}{%- if post.hidden -%}{%- continue -%}{%- endif %}
+<li><a href="{{ post.redirect_to | default: post.url }}">{{ post.title | strip_html }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
+{%- endfor %}
+</ul>
+<footer>inspo: <a href="https://daviddemitriafrica.github.io/">David Africa</a>, <a href="https://sudarsh.com/">Sudarsh Kunnavakkam</a></footer>
+</main>
+<script>
+for (const button of document.querySelectorAll('[data-opens]')) {
+  const more = document.getElementById(button.dataset.opens);
+  const set = (open) => { button.setAttribute('aria-expanded', open); more.hidden = !open; };
+  button.setAttribute('aria-controls', more.id);
+  button.onclick = () => set(more.hidden);
+  set(false);
+}
+</script>
