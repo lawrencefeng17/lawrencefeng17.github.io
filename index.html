@@ -8,49 +8,79 @@ To tuck something away, pair <button data-opens="name">phrase</button> with <spa
 {%- assign to = site.data.links -%}
 <main>
 <h1>Hi, I'm Lawrence!</h1>
-<p>I am currently doing the Anthropic AI Safety Fellowship until March. I'm more than open to chatting about opportunities in AI safety!</p>
+<p>I am currently doing the Anthropic AI Safety Fellowship until the end of February. <br class="wide">I'm trying to figure out what I should do next, so please reach out to me!</p>
 <ul class="reach">
 <li><a href="mailto:{{ to.email }}">{{ to.email }}</a></li>
-<li><a href="{{ '/meeting/' | relative_url }}">meeting</a></li>
-<li><a href="{{ to.github }}">github</a></li>
-<li><a href="{{ to.resume | relative_url }}">resume</a></li>
-<li><a href="{{ '/aboutme/' | relative_url }}">about me</a></li>
+<li><a href="{{ to.x }}">follow me on X</a></li>
 </ul>
 
-<p>I've run <button data-opens="running">one marathon</button>! <span class="more" id="running">I am currently running 20 miles a week! I'd love to run with you!</span></p>
-<p>I try and see <button data-opens="sunsets">every sunset</button><span class="more" id="sunsets">, and post a lot of sunset photos to <a href="{{ to.strava }}">strava</a></span>.</p>
-<p>I love to <button data-opens="hiking">hike</button>! <span class="more" id="hiking">Marin is one of my favorite places in the world!</span></p>
-<p>I was the <button data-opens="casi">lead organizer</button> of the <a href="https://cmuaisafety.com/">Carnegie AI Safety Initiative</a> from 25-26! <span class="more" id="casi">It is one of the things I am most proud of doing! Shoutout to Louis, Vy, Eddie, Shriyan, and Nirvik! I personally believe I was most effective at <button data-opens="outreach">big tent outreach</button>! <span class="more" id="outreach">The organization is now one of the largest on campus, roughly after 3 semesters of rapid growth.</span></span></p>
-<p>People often call me <button data-opens="equanimous">chill, wise, and refreshing</button>. <span class="more" id="equanimous">The word is equanimous, which I learned from Chris Lakin. I think I can be a good listener. I enjoy talking to people about life <em>outside</em> AI safety, such as love, meaning, and <button data-opens="family">family</button>. <span class="more" id="family">(I was once very bitter and resentful toward my family and my life, but have moved far beyond that now).</span></span></p>
-<p>I am in a wonderful multi-year long relationship with <a href="https://spavlinek.github.io/">Sara</a>.</p>
-<p>Not so much these days, but I used to really like <button data-opens="law">constitutional law</button> and jurisprudential philosophy. <span class="more" id="law">This was really interesting to me. I used to listen to the oral arguments and read the arguments.</span></p>
-<p>I'm a big fan of <button data-opens="stories">short stories</button>. <span class="more" id="stories">I like <a href="https://www.thisamericanlife.org/">This American Life</a>.</span></p>
+<h2>Previously,</h2>
+<p>In undergrad, I <button data-opens="papers">worked</button> with <a href="https://www.cs.cmu.edu/~aditirag/">Aditi Raghunathan</a> at CMU on pretraining and regularization. <span class="more" id="papers">I had a wonderful time working with <a href="https://sprin.xyz/">Jacob Springer</a>, <a href="https://grghosal.github.io/">Gaurav Ghosal</a>, and <a href="https://fjzzq2002.github.io/">Ziqian Zhong</a>. With their mentorship, I led two first-author papers:<span class="dots" role="list"><span role="listitem"><a href="https://arxiv.org/abs/2611.10397">Regularization Amplifies Subliminal Learning</a> (ICLR 2027)</span><span role="listitem"><a href="https://arxiv.org/abs/2605.12705">Early Data Exposure Improves Robustness to Subsequent Fine-Tuning</a> (COLM 2026)</span></span></span></p>
+<p>I was the <button data-opens="casi">lead organizer</button> of the <a href="https://cmuaisafety.com/">Carnegie AI Safety Initiative</a> for the 2025-26 school year! <span class="more" id="casi">It is one of the things I am most proud of doing! Shoutout to Louis, Vy, Eddie, Shriyan, Ningning, and Nirvik! I personally believe I was most effective at <button data-opens="outreach">big tent outreach</button>! <span class="more" id="outreach">The organization is now one of the largest on campus, after roughly 3 semesters of rapid growth.</span></span></p>
+
+<h2>I currently want to</h2>
+<ul>
+<li>work on alignment while it makes sense to do so.</li>
+<li>help work on AI safety <button data-opens="comms">comms</button>. Please help me do this! <span class="more" id="comms">I'm a big believer in meeting people where they are. I also enjoy science communication and <button data-opens="teaching">teaching</button>. <span class="more" id="teaching">I designed and taught a <a href="https://docs.google.com/document/d/11hSVDwhiRjqONF5kGo661CZMaCo-zZzmYqql3JbJllg/edit?usp=sharing">technical AI safety fellowship</a> for 3 semesters.</span></span></li>
+<li>read more <button data-opens="scifi">sci-fi</button>. <span class="more" id="scifi">I recently enjoyed Exhalation by Ted Chiang.</span></li>
+</ul>
 
 <h2>I'm currently wondering</h2>
 <ul>
-<li>if we build superintelligence, is handover inevitable? {% include mail.html subject="is handover inevitable?" %}</li>
-<li>is handover bad? {% include mail.html subject="is handover bad?" %}</li>
-<li>models are probably going to be superhumanly aware of their situation (i.e. evaluation awareness, training awareness, user awareness). what do we do as we approach the limit? {% include mail.html subject="what do we do as we approach the limit?" %}</li>
+<li>how we should handle AIs with superhuman <button data-opens="aware">situational awareness</button><span class="more" id="aware">, such as evaluation awareness, training awareness, and user awareness</span>.</li>
+<li>if we build superintelligence, is handover inevitable?</li>
+<li>what is freedom under handover?</li>
+<li>how our social and political <button data-opens="institutions">institutions</button> will need to adapt in the presence of transformative AI. <span class="more" id="institutions">I recently hosted a panel with CMU faculty (which <a href="https://www.youtube.com/watch?v=U2DDKdUvq6k">went a bit viral</a>) about what research and education should look like in a world with superintelligence. Somewhat relatedly, I used to spend a lot of time listening to SCOTUS oral arguments and learning about constitutional law.</span></li>
 </ul>
-<h2>I currently want to, and would love to chat with people about</h2>
+
+<h2>I...</h2>
 <ul>
-<li>doing more AI safety comms! I did the <a href="https://www.youtube.com/watch?v=U2DDKdUvq6k">“Are We Cooked?”</a> faculty panel, and it went kinda viral. {% include mail.html subject="AI safety comms" %}</li>
-<li>read more Scifi. Enjoyed Exhalation from Ted Chiang {% include mail.html subject="Scifi" %}</li>
+<li>have been called <button data-opens="equanimous">old, wise, chill, and refreshing</button>. <span class="more" id="equanimous">I'm happy to just listen, or to give advice, about life <em>outside</em> AI safety, on topics such as <button data-opens="love">love</button>, <button data-opens="meaning">meaning</button>, and <button data-opens="family">family</button>. <span class="more" id="love">I am in a wonderful relationship with <a href="https://spavlinek.github.io/">Sara</a>. </span><span class="more" id="meaning">I try and live by the axiom that life is always worth living; I resonated strongly with the book "Man's Search for Meaning" by Viktor Frankl. </span><span class="more" id="family">I was once very bitter and resentful toward my family for the way I was raised, but no longer, fortunately.</span></span></li>
+<li>have run <button data-opens="running">one marathon</button>! <span class="more" id="running">I am currently running 20 miles a week! I'd love to run with you!</span></li>
+<li>try and see <button data-opens="sunsets">every sunset</button><span class="more" id="sunsets">, and post a lot of sunset photos to <a href="{{ to.strava }}">Strava</a></span>.</li>
+<li>love to <button data-opens="hiking">hike</button>! <span class="more" id="hiking">Marin is one of my favorite places in the world!</span></li>
+<li>am a big fan of <button data-opens="stories">short stories</button>. <span class="more" id="stories">I highly recommend the podcast <a href="https://www.thisamericanlife.org/">This American Life</a>.</span></li>
 </ul>
+
 <h2>some thoughts and some notes</h2>
 <ul class="posts">
 {%- for post in site.posts -%}{%- if post.hidden -%}{%- continue -%}{%- endif %}
-<li><a href="{{ post.redirect_to | default: post.url }}">{{ post.title | strip_html }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
+<li><a href="{{ post.redirect_to | default: post.url }}"{% if post.redirect_to contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ post.title | strip_html }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
 {%- endfor %}
+<li><a href="{{ '/aboutme' | relative_url }}">About me</a><time datetime="2024-03">Mar 2024</time></li>
 </ul>
 <footer>inspo: <a href="https://daviddemitriafrica.github.io/">David Africa</a>, <a href="https://sudarsh.com/">Sudarsh Kunnavakkam</a></footer>
 </main>
 <script>
-for (const button of document.querySelectorAll('[data-opens]')) {
-  const more = document.getElementById(button.dataset.opens);
-  const set = (open) => { button.setAttribute('aria-expanded', open); more.hidden = !open; };
-  button.setAttribute('aria-controls', more.id);
-  button.onclick = () => set(more.hidden);
-  set(false);
+{
+const trig=[...document.querySelectorAll('[data-opens]')],body=t=>document.getElementById(t.dataset.opens),on=t=>t.getAttribute('aria-expanded')==='true';
+const set=(t,open)=>{t.setAttribute('aria-expanded',open);body(t).hidden=!open};
+const fading=new Map(),gliding=new Map(),still=matchMedia('(prefers-reduced-motion:reduce)');
+const tall=e=>e.getBoundingClientRect().height;
+// ease the paragraph from its old height to the one it is about to have
+const glide=(box,from)=>{
+  gliding.get(box)?.cancel();gliding.delete(box);
+  const going=[...fading.keys()].filter(b=>box.contains(b));
+  for(const b of going)b.style.position='absolute';
+  const to=tall(box);
+  for(const b of going)b.style.position='';
+  if(Math.abs(to-from)<1&&!going.length)return;
+  const g=box.animate({height:[from+'px',to+'px'],overflowY:['clip','clip']},{duration:500,easing:'ease-in-out',fill:'forwards'});
+  gliding.set(box,g);
+  g.onfinish=()=>{
+    for(const b of going){const f=fading.get(b);if(f){b.hidden=true;f.cancel();fading.delete(b)}}
+    g.cancel();if(gliding.get(box)===g)gliding.delete(box)}};
+const toggle=t=>{
+  if(still.matches)return set(t,!on(t));
+  const b=body(t),box=t.closest('p,li'),from=tall(box),f=fading.get(b);
+  if(f){ // clicked again mid-fade: come back from wherever it got to
+    const o=getComputedStyle(b).opacity;f.cancel();fading.delete(b);set(t,true);
+    b.animate({opacity:[o,1]},{duration:300,easing:'ease-out'})}
+  else if(on(t)){
+    t.setAttribute('aria-expanded',false);
+    fading.set(b,b.animate({opacity:[1,0]},{duration:400,easing:'ease-out',fill:'forwards'}))}
+  else set(t,true);
+  glide(box,from)};
+for(const t of trig){set(t,false);t.onclick=()=>toggle(t)}
 }
 </script>
