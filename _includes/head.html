@@ -26,6 +26,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap">
+  {%- unless page.url == "/" %}
+  {%- comment %} Garamond's own ← for the home link; Google leaves it out of the main file. {% endcomment %}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..700&text=%E2%86%90&display=swap">
+  {%- endunless %}
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   {%- if page.content contains "$" or page.content contains "\(" %}
   <script>
