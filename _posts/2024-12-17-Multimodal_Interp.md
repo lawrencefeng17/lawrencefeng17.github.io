@@ -1,5 +1,6 @@
 ---
 layout: post
+hidden: true
 title: Finding Language Concepts in a Multimodal Model
 tags: [Projects]
 author: Lawrence Feng
