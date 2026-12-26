@@ -1,13 +1,13 @@
 ---
 layout: standalone
-title: "Learning to Remember"
-subtitle: "Early data exposure improves robustness to subsequent fine-tuning (COLM 2026)"
+title: "Early Data Exposure Improves Robustness to Subsequent Fine-Tuning"
+subtitle: "COLM 2026"
 author: Lawrence Feng, Gaurav R. Ghosal, Jacob Mitchell Springer, Ziqian Zhong, Aditi Raghunathan
 date: 2026-05-16
 tags: [Projects]
 sitemap: false
 permalink: /2026-05-16-learning-to-remember/
-redirect_to: https://ar-forum.github.io/earlyexposure-website/
+redirect_to: https://arxiv.org/abs/2605.12705
 ---
 <!DOCTYPE html>
 <html lang="en">
