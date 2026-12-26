@@ -24,8 +24,23 @@ time { color: var(--quiet); font-size: .88em; }
 .home p { position: relative; margin: 0 0 .55rem; }
 .home ul { list-style: none; margin: 0; padding: 0; }
 .home li { margin-bottom: .3rem; }
-.intro { display: flow-root; }
-.me { float: left; width: 5.5rem; height: auto; border-radius: 3px; margin: .2rem 1.1rem .3rem 0; }
+.intro { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); column-gap: 1.1rem; }
+.intro > * { grid-column: 2; }
+.intro > .me { grid-column: 1; grid-row: 1 / span 3; width: 5.5rem; height: auto; border-radius: 3px; margin-top: .2rem; }
+@media (max-width: 37rem) {
+  .intro { grid-template-rows: auto 1fr auto; }
+  .intro > .me { grid-row: 1 / span 2; }
+  .intro > h1 { margin-bottom: .6rem; }
+  .intro > .reach { grid-row: 2; margin: 0; }
+  .intro > p { grid-column: 1 / -1; grid-row: 3; margin: 1rem 0 0; }
+}
+@media (max-width: 23rem) {
+  .intro { grid-template-columns: 4.5rem minmax(0, 1fr); }
+  .intro > .me { width: 4.5rem; }
+}
+@media (max-width: 22rem) {
+  .intro > .reach { grid-column: 1 / -1; grid-row: 4; margin-top: .5rem; }
+}
 .home .reach { display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; }
 .home .reach li { margin: 0; }
 .home footer { margin-top: 2.5rem; }
