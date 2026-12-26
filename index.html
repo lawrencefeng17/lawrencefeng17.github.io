@@ -7,12 +7,15 @@ To tuck something away, pair <button data-opens="name">phrase</button> with <spa
 {%- endcomment -%}
 {%- assign to = site.data.links -%}
 <main>
+<div class="intro">
+<img class="me" src="{{ '/assets/img/lawrence-river.jpg' | relative_url }}" width="88" height="117" alt="Lawrence smiling with arms crossed, on the rocks beside a river">
 <h1>Hi, I'm Lawrence!</h1>
 <p>I am currently doing the Anthropic AI Safety Fellowship until the end of February. <br class="wide">I'm trying to figure out what I should do next, so please reach out to me!</p>
 <ul class="reach">
 <li><a href="mailto:{{ to.email }}">{{ to.email }}</a></li>
 <li><a href="{{ to.x }}">follow me on X</a></li>
 </ul>
+</div>
 
 <h2>Previously,</h2>
 <p>In undergrad, I <button data-opens="papers">worked</button> with <a href="https://www.cs.cmu.edu/~aditirag/">Aditi Raghunathan</a> at CMU on pretraining and subliminal learning. <span class="more" id="papers">I had a wonderful time working with <a href="https://sprin.xyz/">Jacob Springer</a>, <a href="https://grghosal.github.io/">Gaurav Ghosal</a>, and <a href="https://fjzzq2002.github.io/">Ziqian Zhong</a>. With their mentorship, I led two first-author papers:<span class="dots" role="list"><span role="listitem"><a href="https://arxiv.org/abs/2611.10397">Regularization Amplifies Subliminal Learning</a> (ICLR 2027)</span><span role="listitem"><a href="https://arxiv.org/abs/2605.12705">Early Data Exposure Improves Robustness to Subsequent Fine-Tuning</a> (COLM 2026)</span></span></span></p>
