@@ -1,7 +1,7 @@
 ---
 layout: page
+title: "About me"
 ---
-# About me
 
 I suppose I should begin with a standard introduction...
 
