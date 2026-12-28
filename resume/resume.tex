@@ -101,16 +101,14 @@
 %-----------EDUCATION-----------
 \section{Education}
 \resumeSubHeadingListStart
-    \resumeSubheading
-        {Carnegie Mellon University}{Pittsburgh, Pennsylvania}
-        {M.S. in Machine Learning}{Leave of Absence}
-    \resumeSubSubheading
-        {B.S. in Statistics and Machine Learning; Minor in Computer Science; GPA: 3.90}{May 2026}
-    \resumeItemListStart
-        \resumeItem{Selected coursework: Introduction to Deep Learning; Deep Reinforcement Learning; Probabilistic Graphical Models; Probability and Mathematical Statistics; Algorithm Design and Analysis; Advanced Methods for Data Analysis.}
-    \resumeItemListEnd
+    \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{Carnegie Mellon University} & \textbf{\small Pittsburgh, Pennsylvania} \\
+      \small M.S. in Machine Learning & \small Leave of Absence \\
+      \small B.S. in Statistics and Machine Learning; Minor in Computer Science; GPA: 3.90 & \small May 2026 \\
+    \end{tabular*}
 \resumeSubHeadingListEnd
-\vspace{-14pt}
+\vspace{-18pt}
 
 %-----------PUBLICATIONS-----------
 \section{Publications}
@@ -127,16 +125,24 @@ Ziqian Zhong, and Aditi Raghunathan.
 }
 \vspace{-6pt}
 
-%-----------RESEARCH EXPERIENCE-----------
-\section{Research Experience}
+%-----------EXPERIENCE-----------
+\section{Experience}
 \resumeSubHeadingListStart
+
+    \resumeSubheading
+        {Anthropic Fellows Program}{November 2026 -- Present}
+        {AI Safety Fellow; with Arthur Conmy}{}
+    \resumeItemListStart
+        \resumeItem{Open-sourced replications of 12 system card alignment evaluations (\href{https://safety-research-public.github.io/frontier-eval-replications-blog/}{\textcolor{MidnightBlue}{blog post}}).}
+        \resumeItem{Studying the relationship between evaluation realism, evaluation awareness, and evaluation behavior.}
+    \resumeItemListEnd
 
     \resumeSubheading
         {Research Assistant}{May 2026 -- November 2026}
         {Carnegie Mellon Machine Learning Department; advised by Professor Aditi Raghunathan}{}
     \resumeItemListStart
         \resumeItem{Solo-authored the technical report \href{https://www.lesswrong.com/posts/uWQMtQyMJ5vEGqr7r/subliminal-learning-happens-at-every-rank-given-the-right}{\textcolor{MidnightBlue}{``Subliminal Learning Happens at Every Rank, Given the Right Learning Rate and Enough Data''}}, identifying and addressing methodological issues in prior work.}   
-        \resumeItem{Our follow-up paper shows a more general result. Researchers have found our work clarifying and surprising.}
+        \resumeItem{Showed in a first-author ICLR 2027 paper that regularization, which might be expected to limit the transfer of hidden biases through training data, instead amplifies it across three different settings.}
     \resumeItemListEnd
 
     \resumeSubheading
@@ -149,12 +155,20 @@ Ziqian Zhong, and Aditi Raghunathan.
     \resumeItemListEnd
 
     \resumeSubheading
+        {Inflection AI}{June 2025 -- August 2025}
+        {Member of Technical Staff Intern}{}
+    \resumeItemListStart
+        \resumeItem{Implemented \href{https://github.com/pytorch/torchtune/pull/2868}{\textcolor{MidnightBlue}{Qwen2.5-VL (PR \#2868)}} within the open-source torchtune library, enabling distributed fine-tuning.}
+        \resumeItem{Built an automatic benchmark curation tool using Item Response Theory, increasing the statistical power of LLM-as-a-judge evaluations of stylistic properties; adopted into the company's core evaluation suite.}
+        \resumeItem{Contributed to a company-wide emotional-intelligence evaluation effort by surveying prior work, improving benchmarks, prototyping persona-based user simulators, and building synthetic-data pipelines.}
+    \resumeItemListEnd
+
+    \resumeSubheading
         {Watermarking for Language Models}{December 2024 -- June 2025}
         {Carnegie Mellon Computer Science Department; advised by Professor Wenting Zheng}{}
     \resumeItemListStart
         \resumeItem{Developed a more efficient sampling algorithm for embedding provably quality-preserving watermarks into LLM outputs.}
         \resumeItem{Owned experimental design, implementation, analysis, and progress reporting as the project's sole programmer.}
-        \resumeItem{Synthesized results into clear visualizations and technical reports for collaboration with non-ML researchers.}
     \resumeItemListEnd
 
     \resumeSubheading
@@ -163,30 +177,6 @@ Ziqian Zhong, and Aditi Raghunathan.
     \resumeItemListStart
         \resumeItem{Explored adapting CoTracker's retrospective dense point tracking into predictive models that output future robot states.}
         \resumeItem{Uncovered significant robustness failures in state-of-the-art models through systematic environmental variations.}
-    \resumeItemListEnd
-
-\resumeSubHeadingListEnd
-\vspace{-15pt}
-
-%-----------INDUSTRY EXPERIENCE-----------
-\section{Industry Experience}
-\resumeSubHeadingListStart
-
-    \resumeSubheading
-        {Anthropic Fellows Program}{November 2026 -- Present}
-        {AI Safety Fellow; with Arthur Conmy}{}
-    \resumeItemListStart
-        \resumeItem{Studying the relationship between evaluation realism, evaluation awareness, and evaluation behavior.}
-        \resumeItem{Open-sourced replications of 12 system card alignment evaluations (\href{https://safety-research-public.github.io/frontier-eval-replications-blog/}{\textcolor{MidnightBlue}{blog post}}).}
-    \resumeItemListEnd
-
-    \resumeSubheading
-        {Inflection AI}{June 2025 -- August 2025}
-        {Member of Technical Staff Intern}{}
-    \resumeItemListStart
-        \resumeItem{Implemented \href{https://github.com/pytorch/torchtune/pull/2868}{\textcolor{MidnightBlue}{Qwen2.5-VL (PR \#2868)}} within the open-source torchtune library, enabling distributed fine-tuning.}
-        \resumeItem{Built an automatic benchmark curation tool using Item Response Theory, increasing the statistical power of LLM-as-a-judge evaluations of stylistic properties; adopted into the company's core evaluation suite.}
-        \resumeItem{Contributed to a company-wide emotional-intelligence evaluation effort by surveying prior work, improving benchmarks, prototyping persona-based user simulators, and building synthetic-data pipelines.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -201,7 +191,7 @@ Ziqian Zhong, and Aditi Raghunathan.
         {President (August 2025 -- May 2026), Member}{}
     \resumeItemListStart
         \resumeItem{Spearheaded outreach, growing the mailing list $4\times$ to $\sim$900, and expanded the leadership team $4\times$ to $\sim$16.}
-        \resumeItem{Developed and taught a \href{https://docs.google.com/document/d/11hSVDwhiRjqONF5kGo661CZMaCo-zZzmYqql3JbJllg/edit?usp=sharing}{\textcolor{MidnightBlue}{technical AI safety fundamentals course}} to $\sim$40 people per semester; piloted a jailbreaking hackathon and grew it to $\sim$200 participants.}
+        \resumeItem{Developed and taught a \href{https://docs.google.com/document/d/11hSVDwhiRjqONF5kGo661CZMaCo-zZzmYqql3JbJllg/edit?usp=sharing}{\textcolor{MidnightBlue}{technical AI safety fundamentals course}} to $\sim$40 people per semester; piloted a jailbreaking hackathon and grew it to $\sim$200 participants; hosted a \href{https://www.youtube.com/watch?v=U2DDKdUvq6k}{\textcolor{MidnightBlue}{CMU faculty panel}} on AI, careers, and learning (160k+ views).}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
