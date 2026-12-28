@@ -1,0 +1,19 @@
+<script data-goatcounter="https://lawrencefeng17.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+// Besides visits, count folds being opened and links that leave the site.
+{
+const count = (path, title) => window.goatcounter?.count?.({ path, title: title.trim(), event: true });
+const clicked = (e) => {
+  if (e.type === 'auxclick' && e.button !== 1) return;
+  const el = e.target.closest?.('[data-opens], a[href]');
+  if (!el) return;
+  if (el.dataset.opens) {
+    if (e.type === 'click' && el.getAttribute('aria-expanded') !== 'true') count('fold: ' + el.dataset.opens, el.textContent);
+  } else if (el.protocol === 'mailto:') count('email', 'email');
+  else if (/^https?:$/.test(el.protocol) && el.host !== location.host) count('link: ' + el.href, el.textContent);
+};
+// Capture, so a fold is seen before it changes state.
+addEventListener('click', clicked, true);
+addEventListener('auxclick', clicked, true);
+}
+</script>
